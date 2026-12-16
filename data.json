@@ -1,0 +1,21 @@
+{
+  "site_type": "dashboard",
+  "generated_at": "2026-12-16T22:36:21.032184+00:00",
+  "dashboard": {
+    "tiles": [
+      "Thumbs up",
+      "Thumbs down",
+      "Knowledge-base lookups",
+      "Answers graded",
+      "Feedback per day",
+      "Knowledge-base lookups per day",
+      "Answer quality (judge score, 0-10)",
+      "About the numbers",
+      "Chunks feedback moved up",
+      "Chunks feedback moved down",
+      "Quarantined or flagged chunks"
+    ],
+    "rows": 20,
+    "live": false
+  }
+}
