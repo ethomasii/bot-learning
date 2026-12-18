@@ -1,6 +1,6 @@
 {
   "site_type": "dashboard",
-  "generated_at": "2026-12-17T08:31:03.518355+00:00",
+  "generated_at": "2026-12-18T08:31:04.828805+00:00",
   "dashboard": {
     "tiles": [
       "Thumbs up",
@@ -15,7 +15,7 @@
       "Chunks feedback moved down",
       "Quarantined or flagged chunks"
     ],
-    "rows": 22,
+    "rows": 25,
     "live": false
   }
 }
